@@ -1,0 +1,1018 @@
+
+REGISTROS DE VENTAS
++------+------------------------+-------------+-----------+----------+-----------+
+|  ID  | Producto               | Categoría   |    Precio | Cantidad |  Subtotal |
++------+------------------------+-------------+-----------+----------+-----------+
+|  1   | Balón de fútbol        | Deportes    |    737.52 |        1 |    737.52 |
+|  2   | Juego de sartenes      | Hogar       |  4,009.41 |        4 | 16,037.64 |
+|  3   | Cuaderno               | Papelería   |    172.19 |        1 |    172.19 |
+|  4   | Mouse inalámbrico      | Electrónica |    624.50 |        3 |  1,873.50 |
+|  5   | Bolígrafos (paq.)      | Papelería   |    237.52 |        4 |    950.08 |
+|  6   | Café 1 lb              | Alimentos   |    384.76 |        1 |    384.76 |
+|  7   | Mouse inalámbrico      | Electrónica |    973.60 |        2 |  1,947.20 |
+|  8   | Juego de sartenes      | Hogar       |  4,671.64 |        2 |  9,343.28 |
+|  9   | Monitor 24 pulgadas    | Electrónica |  8,128.66 |        6 | 48,771.96 |
+|  10  | Mochila                | Papelería   |  2,756.40 |        4 | 11,025.60 |
+|  11  | Cuaderno               | Papelería   |    244.89 |        2 |    489.78 |
+|  12  | Mochila                | Papelería   |  2,807.63 |        3 |  8,422.89 |
+|  13  | Chaqueta               | Ropa        |  2,673.01 |        1 |  2,673.01 |
+|  14  | Pesas 5 lb (par)       | Deportes    |  1,750.38 |       10 | 17,503.80 |
+|  15  | Licuadora              | Hogar       |  3,454.42 |        2 |  6,908.84 |
+|  16  | Jeans                  | Ropa        |  1,940.36 |        1 |  1,940.36 |
+|  17  | Camiseta               | Ropa        |    867.76 |        1 |    867.76 |
+|  18  | Pesas 5 lb (par)       | Deportes    |  1,079.74 |        2 |  2,159.48 |
+|  19  | Pesas 5 lb (par)       | Deportes    |  1,653.08 |        6 |  9,918.48 |
+|  20  | Mouse inalámbrico      | Electrónica |  1,066.35 |        5 |  5,331.75 |
+|  21  | Aceite 1 L             | Alimentos   |    214.56 |        7 |  1,501.92 |
+|  22  | Mochila                | Papelería   |  1,389.04 |        2 |  2,778.08 |
+|  23  | Botella deportiva      | Deportes    |    342.87 |        1 |    342.87 |
+|  24  | Esterilla de yoga      | Deportes    |  1,496.42 |        2 |  2,992.84 |
+|  25  | Calculadora científica | Papelería   |  1,066.30 |       10 | 10,663.00 |
+|  26  | Cafetera               | Hogar       |  3,923.41 |        4 | 15,693.64 |
+|  27  | Mouse inalámbrico      | Electrónica |    920.58 |        5 |  4,602.90 |
+|  28  | Pasta 1 lb             | Alimentos   |     58.49 |        2 |    116.98 |
+|  29  | Pasta 1 lb             | Alimentos   |     68.83 |        3 |    206.49 |
+|  30  | Memoria USB 64GB       | Electrónica |    660.36 |        4 |  2,641.44 |
+|  31  | Mochila                | Papelería   |  2,667.78 |        2 |  5,335.56 |
+|  32  | Gorra                  | Ropa        |    394.89 |        1 |    394.89 |
+|  33  | Esterilla de yoga      | Deportes    |  1,766.27 |        4 |  7,065.08 |
+|  34  | Cuaderno               | Papelería   |    225.40 |        1 |    225.40 |
+|  35  | Pesas 5 lb (par)       | Deportes    |  1,068.12 |        4 |  4,272.48 |
+|  36  | Resma de papel         | Papelería   |    527.99 |        3 |  1,583.97 |
+|  37  | Arroz 5 lb             | Alimentos   |    195.66 |        2 |    391.32 |
+|  38  | Jeans                  | Ropa        |  1,315.85 |        6 |  7,895.10 |
+|  39  | Audífonos Bluetooth    | Electrónica |  3,695.72 |        5 | 18,478.60 |
+|  40  | Bolígrafos (paq.)      | Papelería   |    108.25 |        2 |    216.50 |
+|  41  | Bolígrafos (paq.)      | Papelería   |    138.31 |        6 |    829.86 |
+|  42  | Café 1 lb              | Alimentos   |    528.67 |        4 |  2,114.68 |
+|  43  | Pesas 5 lb (par)       | Deportes    |  1,684.24 |        2 |  3,368.48 |
+|  44  | Esterilla de yoga      | Deportes    |  1,125.72 |        2 |  2,251.44 |
+|  45  | Mouse inalámbrico      | Electrónica |    618.52 |        2 |  1,237.04 |
+|  46  | Resma de papel         | Papelería   |    342.13 |        1 |    342.13 |
+|  47  | Memoria USB 64GB       | Electrónica |    615.55 |        1 |    615.55 |
+|  48  | Teclado mecánico       | Electrónica |  2,783.43 |        1 |  2,783.43 |
+|  49  | Botella deportiva      | Deportes    |    389.25 |        1 |    389.25 |
+|  50  | Resma de papel         | Papelería   |    407.62 |        5 |  2,038.10 |
+|  51  | Café 1 lb              | Alimentos   |    278.30 |        3 |    834.90 |
+|  52  | Gorra                  | Ropa        |    546.66 |        6 |  3,279.96 |
+|  53  | Memoria USB 64GB       | Electrónica |    626.73 |        3 |  1,880.19 |
+|  54  | Monitor 24 pulgadas    | Electrónica | 12,233.39 |        5 | 61,166.95 |
+|  55  | Mouse inalámbrico      | Electrónica |    593.69 |        3 |  1,781.07 |
+|  56  | Toallas (set)          | Hogar       |    783.49 |        2 |  1,566.98 |
+|  57  | Monitor 24 pulgadas    | Electrónica | 12,752.14 |        6 | 76,512.84 |
+|  58  | Audífonos Bluetooth    | Electrónica |  3,456.43 |        3 | 10,369.29 |
+|  59  | Audífonos Bluetooth    | Electrónica |  4,279.10 |        6 | 25,674.60 |
+|  60  | Toallas (set)          | Hogar       |  1,085.64 |        1 |  1,085.64 |
+|  61  | Arroz 5 lb             | Alimentos   |    203.05 |        1 |    203.05 |
+|  62  | Aceite 1 L             | Alimentos   |    403.83 |        5 |  2,019.15 |
+|  63  | Gorra                  | Ropa        |    717.95 |        4 |  2,871.80 |
+|  64  | Calculadora científica | Papelería   |    828.02 |        1 |    828.02 |
+|  65  | Cargador USB-C         | Electrónica |    901.80 |        1 |    901.80 |
+|  66  | Camiseta               | Ropa        |    392.62 |        2 |    785.24 |
+|  67  | Bolígrafos (paq.)      | Papelería   |     92.51 |        2 |    185.02 |
+|  68  | Licuadora              | Hogar       |  4,163.62 |        4 | 16,654.48 |
+|  69  | Toallas (set)          | Hogar       |    719.89 |        7 |  5,039.23 |
+|  70  | Cafetera               | Hogar       |  4,337.53 |        3 | 13,012.59 |
+|  71  | Habichuelas 1 lb       | Alimentos   |    126.69 |        3 |    380.07 |
+|  72  | Jeans                  | Ropa        |  2,539.45 |        2 |  5,078.90 |
+|  73  | Gorra                  | Ropa        |    378.53 |        3 |  1,135.59 |
+|  74  | Aceite 1 L             | Alimentos   |    404.38 |        8 |  3,235.04 |
+|  75  | Monitor 24 pulgadas    | Electrónica | 11,537.54 |        3 | 34,612.62 |
+|  76  | Audífonos Bluetooth    | Electrónica |  3,112.90 |        2 |  6,225.80 |
+|  77  | Lámpara de escritorio  | Hogar       |  2,021.30 |        6 | 12,127.80 |
+|  78  | Zapatillas deportivas  | Ropa        |  3,288.73 |        5 | 16,443.65 |
+|  79  | Esterilla de yoga      | Deportes    |  1,334.01 |       10 | 13,340.10 |
+|  80  | Balón de fútbol        | Deportes    |  1,701.79 |        3 |  5,105.37 |
+|  81  | Balón de fútbol        | Deportes    |  2,108.40 |        1 |  2,108.40 |
+|  82  | Audífonos Bluetooth    | Electrónica |  3,727.25 |        1 |  3,727.25 |
+|  83  | Chaqueta               | Ropa        |  2,737.20 |        2 |  5,474.40 |
+|  84  | Esterilla de yoga      | Deportes    |  1,206.49 |        1 |  1,206.49 |
+|  85  | Audífonos Bluetooth    | Electrónica |  3,402.85 |        5 | 17,014.25 |
+|  86  | Audífonos Bluetooth    | Electrónica |  2,500.67 |        1 |  2,500.67 |
+|  87  | Jeans                  | Ropa        |  2,682.46 |        3 |  8,047.38 |
+|  88  | Pasta 1 lb             | Alimentos   |     55.53 |        1 |     55.53 |
+|  89  | Pesas 5 lb (par)       | Deportes    |  1,500.15 |        5 |  7,500.75 |
+|  90  | Resma de papel         | Papelería   |    319.99 |        1 |    319.99 |
+|  91  | Zapatillas deportivas  | Ropa        |  6,994.91 |        5 | 34,974.55 |
+|  92  | Teclado mecánico       | Electrónica |  3,340.31 |        1 |  3,340.31 |
+|  93  | Teclado mecánico       | Electrónica |  5,620.46 |        6 | 33,722.76 |
+|  94  | Pasta 1 lb             | Alimentos   |     96.22 |        7 |    673.54 |
+|  95  | Juego de sartenes      | Hogar       |  4,728.62 |        5 | 23,643.10 |
+|  96  | Arroz 5 lb             | Alimentos   |    205.11 |        7 |  1,435.77 |
+|  97  | Habichuelas 1 lb       | Alimentos   |    149.13 |        5 |    745.65 |
+|  98  | Jeans                  | Ropa        |  2,774.75 |        1 |  2,774.75 |
+|  99  | Monitor 24 pulgadas    | Electrónica |  8,945.82 |        5 | 44,729.10 |
+| 100  | Aceite 1 L             | Alimentos   |    267.14 |        5 |  1,335.70 |
+| 101  | Juego de sartenes      | Hogar       |  1,870.99 |        1 |  1,870.99 |
+| 102  | Zapatillas deportivas  | Ropa        |  6,821.76 |        9 | 61,395.84 |
+| 103  | Zapatillas deportivas  | Ropa        |  5,707.41 |        2 | 11,414.82 |
+| 104  | Mochila                | Papelería   |  3,060.25 |        1 |  3,060.25 |
+| 105  | Jeans                  | Ropa        |  2,361.18 |       10 | 23,611.80 |
+| 106  | Audífonos Bluetooth    | Electrónica |  3,289.71 |        2 |  6,579.42 |
+| 107  | Gorra                  | Ropa        |    663.73 |        2 |  1,327.46 |
+| 108  | Pasta 1 lb             | Alimentos   |     65.45 |        1 |     65.45 |
+| 109  | Arroz 5 lb             | Alimentos   |    252.79 |        5 |  1,263.95 |
+| 110  | Pesas 5 lb (par)       | Deportes    |  1,300.64 |        1 |  1,300.64 |
+| 111  | Esterilla de yoga      | Deportes    |  1,347.79 |        3 |  4,043.37 |
+| 112  | Memoria USB 64GB       | Electrónica |    750.02 |        2 |  1,500.04 |
+| 113  | Botella deportiva      | Deportes    |    462.02 |        4 |  1,848.08 |
+| 114  | Bolígrafos (paq.)      | Papelería   |    122.20 |        3 |    366.60 |
+| 115  | Habichuelas 1 lb       | Alimentos   |    139.85 |        1 |    139.85 |
+| 116  | Mochila                | Papelería   |  1,833.97 |        5 |  9,169.85 |
+| 117  | Zapatillas deportivas  | Ropa        |  3,550.91 |        5 | 17,754.55 |
+| 118  | Mochila                | Papelería   |  1,969.47 |        2 |  3,938.94 |
+| 119  | Cafetera               | Hogar       |  3,840.06 |        7 | 26,880.42 |
+| 120  | Pesas 5 lb (par)       | Deportes    |  1,624.74 |        1 |  1,624.74 |
+| 121  | Esterilla de yoga      | Deportes    |    712.06 |        8 |  5,696.48 |
+| 122  | Lámpara de escritorio  | Hogar       |  1,036.96 |        1 |  1,036.96 |
+| 123  | Audífonos Bluetooth    | Electrónica |  2,234.53 |        2 |  4,469.06 |
+| 124  | Monitor 24 pulgadas    | Electrónica | 10,193.87 |        3 | 30,581.61 |
+| 125  | Toallas (set)          | Hogar       |  1,094.38 |        1 |  1,094.38 |
+| 126  | Balón de fútbol        | Deportes    |  2,038.99 |        6 | 12,233.94 |
+| 127  | Monitor 24 pulgadas    | Electrónica |  8,922.47 |        5 | 44,612.35 |
+| 128  | Botella deportiva      | Deportes    |    282.64 |        1 |    282.64 |
+| 129  | Monitor 24 pulgadas    | Electrónica |  8,366.70 |        2 | 16,733.40 |
+| 130  | Resma de papel         | Papelería   |    440.77 |        8 |  3,526.16 |
+| 131  | Pasta 1 lb             | Alimentos   |     99.83 |        7 |    698.81 |
+| 132  | Pasta 1 lb             | Alimentos   |     79.53 |        1 |     79.53 |
+| 133  | Leche 1 L              | Alimentos   |     85.55 |        1 |     85.55 |
+| 134  | Esterilla de yoga      | Deportes    |  1,518.98 |        3 |  4,556.94 |
+| 135  | Pesas 5 lb (par)       | Deportes    |  1,202.06 |        1 |  1,202.06 |
+| 136  | Jeans                  | Ropa        |  1,743.43 |        2 |  3,486.86 |
+| 137  | Cuaderno               | Papelería   |     86.29 |        1 |     86.29 |
+| 138  | Pesas 5 lb (par)       | Deportes    |  1,677.06 |        1 |  1,677.06 |
+| 139  | Aceite 1 L             | Alimentos   |    319.37 |        2 |    638.74 |
+| 140  | Toallas (set)          | Hogar       |    989.48 |        4 |  3,957.92 |
+| 141  | Balón de fútbol        | Deportes    |  1,985.10 |        4 |  7,940.40 |
+| 142  | Leche 1 L              | Alimentos   |     70.35 |        2 |    140.70 |
+| 143  | Leche 1 L              | Alimentos   |    102.29 |        4 |    409.16 |
+| 144  | Bolígrafos (paq.)      | Papelería   |    187.41 |        1 |    187.41 |
+| 145  | Arroz 5 lb             | Alimentos   |    234.44 |        3 |    703.32 |
+| 146  | Habichuelas 1 lb       | Alimentos   |     93.20 |        2 |    186.40 |
+| 147  | Cafetera               | Hogar       |  4,089.91 |        7 | 28,629.37 |
+| 148  | Resma de papel         | Papelería   |    459.01 |        1 |    459.01 |
+| 149  | Café 1 lb              | Alimentos   |    510.06 |        1 |    510.06 |
+| 150  | Gorra                  | Ropa        |    496.41 |        2 |    992.82 |
+| 151  | Gorra                  | Ropa        |    466.95 |        8 |  3,735.60 |
+| 152  | Aceite 1 L             | Alimentos   |    383.68 |        2 |    767.36 |
+| 153  | Balón de fútbol        | Deportes    |  2,199.86 |        2 |  4,399.72 |
+| 154  | Balón de fútbol        | Deportes    |  1,871.85 |        3 |  5,615.55 |
+| 155  | Mouse inalámbrico      | Electrónica |    599.52 |        1 |    599.52 |
+| 156  | Juego de sartenes      | Hogar       |  2,178.66 |        3 |  6,535.98 |
+| 157  | Bolígrafos (paq.)      | Papelería   |    182.31 |        1 |    182.31 |
+| 158  | Jeans                  | Ropa        |  2,411.79 |        9 | 21,706.11 |
+| 159  | Balón de fútbol        | Deportes    |  1,866.69 |        1 |  1,866.69 |
+| 160  | Camiseta               | Ropa        |    841.88 |        7 |  5,893.16 |
+| 161  | Calculadora científica | Papelería   |  1,106.15 |        4 |  4,424.60 |
+| 162  | Cargador USB-C         | Electrónica |    867.96 |        3 |  2,603.88 |
+| 163  | Memoria USB 64GB       | Electrónica |    686.24 |        6 |  4,117.44 |
+| 164  | Cuaderno               | Papelería   |    211.28 |        3 |    633.84 |
+| 165  | Teclado mecánico       | Electrónica |  4,630.98 |        3 | 13,892.94 |
+| 166  | Cargador USB-C         | Electrónica |    835.66 |        1 |    835.66 |
+| 167  | Leche 1 L              | Alimentos   |     76.33 |        9 |    686.97 |
+| 168  | Botella deportiva      | Deportes    |    709.75 |        2 |  1,419.50 |
+| 169  | Esterilla de yoga      | Deportes    |  1,339.09 |        7 |  9,373.63 |
+| 170  | Leche 1 L              | Alimentos   |     96.13 |        4 |    384.52 |
+| 171  | Zapatillas deportivas  | Ropa        |  6,758.57 |        5 | 33,792.85 |
+| 172  | Teclado mecánico       | Electrónica |  6,026.52 |        1 |  6,026.52 |
+| 173  | Pasta 1 lb             | Alimentos   |     88.57 |        2 |    177.14 |
+| 174  | Monitor 24 pulgadas    | Electrónica | 13,031.19 |        1 | 13,031.19 |
+| 175  | Lámpara de escritorio  | Hogar       |  1,896.75 |        2 |  3,793.50 |
+| 176  | Mochila                | Papelería   |  2,178.32 |        2 |  4,356.64 |
+| 177  | Licuadora              | Hogar       |  2,996.47 |        2 |  5,992.94 |
+| 178  | Bolígrafos (paq.)      | Papelería   |    231.93 |        3 |    695.79 |
+| 179  | Leche 1 L              | Alimentos   |    117.58 |        1 |    117.58 |
+| 180  | Toallas (set)          | Hogar       |  1,291.79 |        2 |  2,583.58 |
+| 181  | Mochila                | Papelería   |  1,988.50 |        3 |  5,965.50 |
+| 182  | Habichuelas 1 lb       | Alimentos   |    124.03 |        2 |    248.06 |
+| 183  | Aceite 1 L             | Alimentos   |    267.46 |        1 |    267.46 |
+| 184  | Pesas 5 lb (par)       | Deportes    |  1,247.10 |        4 |  4,988.40 |
+| 185  | Pesas 5 lb (par)       | Deportes    |  1,110.70 |        4 |  4,442.80 |
+| 186  | Chaqueta               | Ropa        |  5,418.12 |        3 | 16,254.36 |
+| 187  | Camiseta               | Ropa        |  1,057.73 |        1 |  1,057.73 |
+| 188  | Jeans                  | Ropa        |  1,804.54 |        4 |  7,218.16 |
+| 189  | Lámpara de escritorio  | Hogar       |    768.27 |        1 |    768.27 |
+| 190  | Jeans                  | Ropa        |  2,475.74 |        4 |  9,902.96 |
+| 191  | Audífonos Bluetooth    | Electrónica |  3,222.19 |        2 |  6,444.38 |
+| 192  | Aceite 1 L             | Alimentos   |    240.56 |        1 |    240.56 |
+| 193  | Arroz 5 lb             | Alimentos   |    295.10 |        2 |    590.20 |
+| 194  | Cargador USB-C         | Electrónica |    822.08 |        1 |    822.08 |
+| 195  | Cafetera               | Hogar       |  5,791.42 |        1 |  5,791.42 |
+| 196  | Licuadora              | Hogar       |  4,041.64 |        2 |  8,083.28 |
+| 197  | Resma de papel         | Papelería   |    340.94 |        3 |  1,022.82 |
+| 198  | Leche 1 L              | Alimentos   |     87.84 |        3 |    263.52 |
+| 199  | Aceite 1 L             | Alimentos   |    325.10 |        1 |    325.10 |
+| 200  | Balón de fútbol        | Deportes    |  2,121.39 |        1 |  2,121.39 |
+| 201  | Lámpara de escritorio  | Hogar       |  1,690.64 |        1 |  1,690.64 |
+| 202  | Cafetera               | Hogar       |  2,207.77 |        1 |  2,207.77 |
+| 203  | Habichuelas 1 lb       | Alimentos   |    127.50 |        1 |    127.50 |
+| 204  | Lámpara de escritorio  | Hogar       |  1,760.43 |        4 |  7,041.72 |
+| 205  | Arroz 5 lb             | Alimentos   |    276.23 |        7 |  1,933.61 |
+| 206  | Pesas 5 lb (par)       | Deportes    |  1,367.65 |        3 |  4,102.95 |
+| 207  | Pesas 5 lb (par)       | Deportes    |  1,899.25 |        5 |  9,496.25 |
+| 208  | Audífonos Bluetooth    | Electrónica |  1,997.77 |        2 |  3,995.54 |
+| 209  | Esterilla de yoga      | Deportes    |  1,126.98 |        2 |  2,253.96 |
+| 210  | Gorra                  | Ropa        |    865.61 |        2 |  1,731.22 |
+| 211  | Leche 1 L              | Alimentos   |     74.83 |        1 |     74.83 |
+| 212  | Habichuelas 1 lb       | Alimentos   |    105.79 |        1 |    105.79 |
+| 213  | Mouse inalámbrico      | Electrónica |  1,171.43 |        5 |  5,857.15 |
+| 214  | Resma de papel         | Papelería   |    536.71 |       10 |  5,367.10 |
+| 215  | Esterilla de yoga      | Deportes    |  1,291.50 |        4 |  5,166.00 |
+| 216  | Toallas (set)          | Hogar       |  1,118.96 |        2 |  2,237.92 |
+| 217  | Jeans                  | Ropa        |  3,193.89 |        2 |  6,387.78 |
+| 218  | Arroz 5 lb             | Alimentos   |    245.80 |        2 |    491.60 |
+| 219  | Camiseta               | Ropa        |  1,079.07 |        2 |  2,158.14 |
+| 220  | Botella deportiva      | Deportes    |    437.34 |        8 |  3,498.72 |
+| 221  | Cuaderno               | Papelería   |    146.42 |        2 |    292.84 |
+| 222  | Camiseta               | Ropa        |  1,174.66 |        2 |  2,349.32 |
+| 223  | Cuaderno               | Papelería   |    184.96 |        3 |    554.88 |
+| 224  | Arroz 5 lb             | Alimentos   |    206.26 |        2 |    412.52 |
+| 225  | Habichuelas 1 lb       | Alimentos   |    115.36 |        1 |    115.36 |
+| 226  | Chaqueta               | Ropa        |  2,458.55 |        1 |  2,458.55 |
+| 227  | Botella deportiva      | Deportes    |    328.93 |        9 |  2,960.37 |
+| 228  | Bolígrafos (paq.)      | Papelería   |    236.15 |        2 |    472.30 |
+| 229  | Cargador USB-C         | Electrónica |    655.99 |        1 |    655.99 |
+| 230  | Monitor 24 pulgadas    | Electrónica | 13,655.89 |        3 | 40,967.67 |
+| 231  | Toallas (set)          | Hogar       |  1,532.65 |        1 |  1,532.65 |
+| 232  | Esterilla de yoga      | Deportes    |  1,098.59 |        2 |  2,197.18 |
+| 233  | Café 1 lb              | Alimentos   |    387.04 |        1 |    387.04 |
+| 234  | Cafetera               | Hogar       |  3,983.79 |        6 | 23,902.74 |
+| 235  | Teclado mecánico       | Electrónica |  5,590.70 |        6 | 33,544.20 |
+| 236  | Chaqueta               | Ropa        |  2,935.10 |        1 |  2,935.10 |
+| 237  | Esterilla de yoga      | Deportes    |  1,604.97 |        3 |  4,814.91 |
+| 238  | Botella deportiva      | Deportes    |    812.42 |        2 |  1,624.84 |
+| 239  | Aceite 1 L             | Alimentos   |    273.14 |        4 |  1,092.56 |
+| 240  | Leche 1 L              | Alimentos   |    125.97 |        6 |    755.82 |
+| 241  | Pesas 5 lb (par)       | Deportes    |  1,528.98 |        1 |  1,528.98 |
+| 242  | Arroz 5 lb             | Alimentos   |    224.54 |        2 |    449.08 |
+| 243  | Leche 1 L              | Alimentos   |    129.30 |        5 |    646.50 |
+| 244  | Pesas 5 lb (par)       | Deportes    |  1,444.86 |        1 |  1,444.86 |
+| 245  | Resma de papel         | Papelería   |    369.64 |        1 |    369.64 |
+| 246  | Arroz 5 lb             | Alimentos   |    253.63 |        2 |    507.26 |
+| 247  | Pesas 5 lb (par)       | Deportes    |  1,350.98 |        3 |  4,052.94 |
+| 248  | Licuadora              | Hogar       |  3,749.32 |        9 | 33,743.88 |
+| 249  | Chaqueta               | Ropa        |  4,424.47 |        3 | 13,273.41 |
+| 250  | Chaqueta               | Ropa        |  3,330.03 |        2 |  6,660.06 |
+| 251  | Botella deportiva      | Deportes    |    817.05 |        1 |    817.05 |
+| 252  | Mouse inalámbrico      | Electrónica |    923.37 |        7 |  6,463.59 |
+| 253  | Licuadora              | Hogar       |  3,632.11 |        1 |  3,632.11 |
+| 254  | Balón de fútbol        | Deportes    |  1,365.52 |        4 |  5,462.08 |
+| 255  | Audífonos Bluetooth    | Electrónica |  2,473.12 |        1 |  2,473.12 |
+| 256  | Zapatillas deportivas  | Ropa        |  4,653.43 |        1 |  4,653.43 |
+| 257  | Pasta 1 lb             | Alimentos   |     92.50 |        1 |     92.50 |
+| 258  | Licuadora              | Hogar       |  4,211.32 |        2 |  8,422.64 |
+| 259  | Pesas 5 lb (par)       | Deportes    |  1,447.43 |        3 |  4,342.29 |
+| 260  | Toallas (set)          | Hogar       |  1,237.90 |        2 |  2,475.80 |
+| 261  | Balón de fútbol        | Deportes    |  2,048.36 |        2 |  4,096.72 |
+| 262  | Chaqueta               | Ropa        |  2,552.91 |        2 |  5,105.82 |
+| 263  | Chaqueta               | Ropa        |  3,047.04 |        9 | 27,423.36 |
+| 264  | Esterilla de yoga      | Deportes    |  1,148.20 |        2 |  2,296.40 |
+| 265  | Leche 1 L              | Alimentos   |     76.40 |        2 |    152.80 |
+| 266  | Chaqueta               | Ropa        |  3,035.55 |        4 | 12,142.20 |
+| 267  | Memoria USB 64GB       | Electrónica |    497.90 |        1 |    497.90 |
+| 268  | Balón de fútbol        | Deportes    |  2,065.93 |        4 |  8,263.72 |
+| 269  | Jeans                  | Ropa        |  2,414.13 |        2 |  4,828.26 |
+| 270  | Pesas 5 lb (par)       | Deportes    |  1,582.98 |        4 |  6,331.92 |
+| 271  | Pesas 5 lb (par)       | Deportes    |  1,591.07 |        7 | 11,137.49 |
+| 272  | Balón de fútbol        | Deportes    |  1,163.40 |        2 |  2,326.80 |
+| 273  | Mochila                | Papelería   |  2,584.43 |        1 |  2,584.43 |
+| 274  | Zapatillas deportivas  | Ropa        |  6,237.40 |        1 |  6,237.40 |
+| 275  | Cafetera               | Hogar       |  5,493.49 |        2 | 10,986.98 |
+| 276  | Mochila                | Papelería   |  2,810.09 |        1 |  2,810.09 |
+| 277  | Aceite 1 L             | Alimentos   |    364.24 |        2 |    728.48 |
+| 278  | Monitor 24 pulgadas    | Electrónica | 13,758.81 |        1 | 13,758.81 |
+| 279  | Toallas (set)          | Hogar       |  1,567.27 |        5 |  7,836.35 |
+| 280  | Camiseta               | Ropa        |  1,022.08 |        1 |  1,022.08 |
+| 281  | Cuaderno               | Papelería   |    146.41 |        4 |    585.64 |
+| 282  | Esterilla de yoga      | Deportes    |  1,301.47 |        5 |  6,507.35 |
+| 283  | Camiseta               | Ropa        |    923.61 |        2 |  1,847.22 |
+| 284  | Resma de papel         | Papelería   |    368.56 |        3 |  1,105.68 |
+| 285  | Balón de fútbol        | Deportes    |  1,653.11 |        2 |  3,306.22 |
+| 286  | Esterilla de yoga      | Deportes    |  1,379.09 |        1 |  1,379.09 |
+| 287  | Audífonos Bluetooth    | Electrónica |  2,413.09 |        2 |  4,826.18 |
+| 288  | Mouse inalámbrico      | Electrónica |  1,115.44 |        1 |  1,115.44 |
+| 289  | Aceite 1 L             | Alimentos   |    347.51 |        4 |  1,390.04 |
+| 290  | Calculadora científica | Papelería   |  1,325.44 |        4 |  5,301.76 |
+| 291  | Habichuelas 1 lb       | Alimentos   |     87.92 |        2 |    175.84 |
+| 292  | Aceite 1 L             | Alimentos   |    207.20 |        2 |    414.40 |
+| 293  | Leche 1 L              | Alimentos   |    127.03 |        6 |    762.18 |
+| 294  | Memoria USB 64GB       | Electrónica |    483.67 |        7 |  3,385.69 |
+| 295  | Esterilla de yoga      | Deportes    |    672.66 |        1 |    672.66 |
+| 296  | Monitor 24 pulgadas    | Electrónica |  8,095.88 |        1 |  8,095.88 |
+| 297  | Balón de fútbol        | Deportes    |    775.87 |        2 |  1,551.74 |
+| 298  | Cafetera               | Hogar       |  2,741.34 |        5 | 13,706.70 |
+| 299  | Bolígrafos (paq.)      | Papelería   |    209.00 |        5 |  1,045.00 |
+| 300  | Lámpara de escritorio  | Hogar       |  1,861.55 |        5 |  9,307.75 |
+| 301  | Cuaderno               | Papelería   |    112.68 |       10 |  1,126.80 |
+| 302  | Cafetera               | Hogar       |  2,927.68 |        1 |  2,927.68 |
+| 303  | Balón de fútbol        | Deportes    |    897.70 |        2 |  1,795.40 |
+| 304  | Cafetera               | Hogar       |  3,227.46 |        1 |  3,227.46 |
+| 305  | Mouse inalámbrico      | Electrónica |  1,006.29 |        3 |  3,018.87 |
+| 306  | Balón de fútbol        | Deportes    |  1,414.37 |        5 |  7,071.85 |
+| 307  | Resma de papel         | Papelería   |    309.44 |        2 |    618.88 |
+| 308  | Cuaderno               | Papelería   |    198.18 |        7 |  1,387.26 |
+| 309  | Esterilla de yoga      | Deportes    |  1,149.65 |        9 | 10,346.85 |
+| 310  | Monitor 24 pulgadas    | Electrónica | 13,007.44 |        2 | 26,014.88 |
+| 311  | Monitor 24 pulgadas    | Electrónica | 12,130.61 |        2 | 24,261.22 |
+| 312  | Teclado mecánico       | Electrónica |  4,933.19 |        1 |  4,933.19 |
+| 313  | Chaqueta               | Ropa        |  4,215.77 |        3 | 12,647.31 |
+| 314  | Gorra                  | Ropa        |    896.78 |        3 |  2,690.34 |
+| 315  | Pasta 1 lb             | Alimentos   |     88.30 |        1 |     88.30 |
+| 316  | Balón de fútbol        | Deportes    |  1,979.19 |        3 |  5,937.57 |
+| 317  | Bolígrafos (paq.)      | Papelería   |    174.62 |        6 |  1,047.72 |
+| 318  | Aceite 1 L             | Alimentos   |    382.03 |        2 |    764.06 |
+| 319  | Balón de fútbol        | Deportes    |  1,168.82 |        2 |  2,337.64 |
+| 320  | Zapatillas deportivas  | Ropa        |  7,267.96 |        4 | 29,071.84 |
+| 321  | Arroz 5 lb             | Alimentos   |    192.77 |        1 |    192.77 |
+| 322  | Arroz 5 lb             | Alimentos   |    284.24 |        2 |    568.48 |
+| 323  | Cafetera               | Hogar       |  2,145.92 |        8 | 17,167.36 |
+| 324  | Mochila                | Papelería   |  2,441.03 |        2 |  4,882.06 |
+| 325  | Botella deportiva      | Deportes    |    814.26 |        4 |  3,257.04 |
+| 326  | Chaqueta               | Ropa        |  3,093.57 |        1 |  3,093.57 |
+| 327  | Bolígrafos (paq.)      | Papelería   |    114.04 |        2 |    228.08 |
+| 328  | Teclado mecánico       | Electrónica |  5,881.49 |        2 | 11,762.98 |
+| 329  | Chaqueta               | Ropa        |  2,791.56 |        2 |  5,583.12 |
+| 330  | Resma de papel         | Papelería   |    445.66 |        3 |  1,336.98 |
+| 331  | Cargador USB-C         | Electrónica |  1,046.81 |        5 |  5,234.05 |
+| 332  | Camiseta               | Ropa        |    503.35 |        4 |  2,013.40 |
+| 333  | Zapatillas deportivas  | Ropa        |  4,255.12 |        1 |  4,255.12 |
+| 334  | Cafetera               | Hogar       |  4,595.11 |        1 |  4,595.11 |
+| 335  | Balón de fútbol        | Deportes    |    837.64 |        3 |  2,512.92 |
+| 336  | Leche 1 L              | Alimentos   |     97.22 |        1 |     97.22 |
+| 337  | Zapatillas deportivas  | Ropa        |  6,384.18 |        3 | 19,152.54 |
+| 338  | Audífonos Bluetooth    | Electrónica |  1,966.74 |        4 |  7,866.96 |
+| 339  | Memoria USB 64GB       | Electrónica |    340.79 |        2 |    681.58 |
+| 340  | Leche 1 L              | Alimentos   |    106.42 |        2 |    212.84 |
+| 341  | Cafetera               | Hogar       |  2,366.65 |        2 |  4,733.30 |
+| 342  | Chaqueta               | Ropa        |  3,703.21 |        3 | 11,109.63 |
+| 343  | Mouse inalámbrico      | Electrónica |    746.45 |        3 |  2,239.35 |
+| 344  | Mouse inalámbrico      | Electrónica |    676.06 |        1 |    676.06 |
+| 345  | Lámpara de escritorio  | Hogar       |  1,134.17 |        1 |  1,134.17 |
+| 346  | Habichuelas 1 lb       | Alimentos   |    114.45 |        1 |    114.45 |
+| 347  | Bolígrafos (paq.)      | Papelería   |    190.06 |        5 |    950.30 |
+| 348  | Camiseta               | Ropa        |    687.51 |        4 |  2,750.04 |
+| 349  | Arroz 5 lb             | Alimentos   |    244.37 |        1 |    244.37 |
+| 350  | Chaqueta               | Ropa        |  3,502.50 |        2 |  7,005.00 |
+| 351  | Botella deportiva      | Deportes    |    438.18 |        2 |    876.36 |
+| 352  | Jeans                  | Ropa        |  2,802.64 |        3 |  8,407.92 |
+| 353  | Esterilla de yoga      | Deportes    |    705.76 |        6 |  4,234.56 |
+| 354  | Toallas (set)          | Hogar       |  1,188.87 |        3 |  3,566.61 |
+| 355  | Aceite 1 L             | Alimentos   |    364.08 |        1 |    364.08 |
+| 356  | Licuadora              | Hogar       |  3,884.59 |        1 |  3,884.59 |
+| 357  | Bolígrafos (paq.)      | Papelería   |    279.30 |        2 |    558.60 |
+| 358  | Pesas 5 lb (par)       | Deportes    |  1,159.90 |        1 |  1,159.90 |
+| 359  | Juego de sartenes      | Hogar       |  3,607.20 |        4 | 14,428.80 |
+| 360  | Balón de fútbol        | Deportes    |    965.72 |        5 |  4,828.60 |
+| 361  | Leche 1 L              | Alimentos   |    115.27 |        4 |    461.08 |
+| 362  | Habichuelas 1 lb       | Alimentos   |    153.93 |        3 |    461.79 |
+| 363  | Esterilla de yoga      | Deportes    |  1,637.10 |        3 |  4,911.30 |
+| 364  | Toallas (set)          | Hogar       |    668.29 |        2 |  1,336.58 |
+| 365  | Zapatillas deportivas  | Ropa        |  5,457.10 |        2 | 10,914.20 |
+| 366  | Teclado mecánico       | Electrónica |  4,346.97 |        1 |  4,346.97 |
+| 367  | Zapatillas deportivas  | Ropa        |  2,883.66 |        6 | 17,301.96 |
+| 368  | Cargador USB-C         | Electrónica |    795.56 |        2 |  1,591.12 |
+| 369  | Resma de papel         | Papelería   |    537.64 |        4 |  2,150.56 |
+| 370  | Monitor 24 pulgadas    | Electrónica | 13,408.82 |        3 | 40,226.46 |
+| 371  | Lámpara de escritorio  | Hogar       |  1,607.51 |        2 |  3,215.02 |
+| 372  | Monitor 24 pulgadas    | Electrónica |  8,172.76 |        7 | 57,209.32 |
+| 373  | Camiseta               | Ropa        |    778.87 |        1 |    778.87 |
+| 374  | Toallas (set)          | Hogar       |  1,590.99 |        3 |  4,772.97 |
+| 375  | Bolígrafos (paq.)      | Papelería   |    160.06 |        7 |  1,120.42 |
+| 376  | Leche 1 L              | Alimentos   |    116.47 |        4 |    465.88 |
+| 377  | Memoria USB 64GB       | Electrónica |    623.65 |        1 |    623.65 |
+| 378  | Cargador USB-C         | Electrónica |    858.78 |        1 |    858.78 |
+| 379  | Pesas 5 lb (par)       | Deportes    |  1,266.70 |        3 |  3,800.10 |
+| 380  | Lámpara de escritorio  | Hogar       |  1,165.35 |        3 |  3,496.05 |
+| 381  | Botella deportiva      | Deportes    |    333.82 |        4 |  1,335.28 |
+| 382  | Teclado mecánico       | Electrónica |  4,735.69 |        3 | 14,207.07 |
+| 383  | Jeans                  | Ropa        |  2,540.23 |        5 | 12,701.15 |
+| 384  | Balón de fútbol        | Deportes    |  1,669.04 |        2 |  3,338.08 |
+| 385  | Camiseta               | Ropa        |    658.21 |        1 |    658.21 |
+| 386  | Lámpara de escritorio  | Hogar       |  2,121.50 |        2 |  4,243.00 |
+| 387  | Juego de sartenes      | Hogar       |  2,264.84 |        1 |  2,264.84 |
+| 388  | Cargador USB-C         | Electrónica |    928.16 |        5 |  4,640.80 |
+| 389  | Cuaderno               | Papelería   |    185.77 |        6 |  1,114.62 |
+| 390  | Bolígrafos (paq.)      | Papelería   |    211.39 |        1 |    211.39 |
+| 391  | Cafetera               | Hogar       |  5,217.08 |        1 |  5,217.08 |
+| 392  | Arroz 5 lb             | Alimentos   |    237.52 |        4 |    950.08 |
+| 393  | Toallas (set)          | Hogar       |  1,210.60 |        4 |  4,842.40 |
+| 394  | Café 1 lb              | Alimentos   |    410.20 |        2 |    820.40 |
+| 395  | Café 1 lb              | Alimentos   |    360.35 |        8 |  2,882.80 |
+| 396  | Leche 1 L              | Alimentos   |    116.17 |        5 |    580.85 |
+| 397  | Resma de papel         | Papelería   |    393.04 |        1 |    393.04 |
+| 398  | Cafetera               | Hogar       |  2,467.43 |        1 |  2,467.43 |
+| 399  | Botella deportiva      | Deportes    |    818.18 |        3 |  2,454.54 |
+| 400  | Memoria USB 64GB       | Electrónica |    722.95 |        6 |  4,337.70 |
+| 401  | Camiseta               | Ropa        |    998.65 |        1 |    998.65 |
+| 402  | Bolígrafos (paq.)      | Papelería   |    262.83 |        1 |    262.83 |
+| 403  | Toallas (set)          | Hogar       |  1,484.63 |        8 | 11,877.04 |
+| 404  | Arroz 5 lb             | Alimentos   |    235.50 |        2 |    471.00 |
+| 405  | Arroz 5 lb             | Alimentos   |    232.49 |        1 |    232.49 |
+| 406  | Memoria USB 64GB       | Electrónica |    624.98 |        5 |  3,124.90 |
+| 407  | Licuadora              | Hogar       |  3,146.70 |        5 | 15,733.50 |
+| 408  | Pesas 5 lb (par)       | Deportes    |  1,734.73 |        2 |  3,469.46 |
+| 409  | Cuaderno               | Papelería   |    232.11 |        1 |    232.11 |
+| 410  | Juego de sartenes      | Hogar       |  3,446.41 |        4 | 13,785.64 |
+| 411  | Calculadora científica | Papelería   |    777.86 |        1 |    777.86 |
+| 412  | Camiseta               | Ropa        |    390.59 |        2 |    781.18 |
+| 413  | Calculadora científica | Papelería   |    722.23 |        5 |  3,611.15 |
+| 414  | Pasta 1 lb             | Alimentos   |     84.48 |        3 |    253.44 |
+| 415  | Bolígrafos (paq.)      | Papelería   |    238.08 |        1 |    238.08 |
+| 416  | Cargador USB-C         | Electrónica |    614.61 |        3 |  1,843.83 |
+| 417  | Licuadora              | Hogar       |  3,927.50 |        2 |  7,855.00 |
+| 418  | Resma de papel         | Papelería   |    416.98 |       10 |  4,169.80 |
+| 419  | Cuaderno               | Papelería   |    134.19 |        2 |    268.38 |
+| 420  | Botella deportiva      | Deportes    |    887.68 |        1 |    887.68 |
+| 421  | Teclado mecánico       | Electrónica |  5,654.08 |        2 | 11,308.16 |
+| 422  | Balón de fútbol        | Deportes    |  1,857.25 |        4 |  7,429.00 |
+| 423  | Jeans                  | Ropa        |  1,288.67 |        3 |  3,866.01 |
+| 424  | Pesas 5 lb (par)       | Deportes    |  1,813.42 |        4 |  7,253.68 |
+| 425  | Botella deportiva      | Deportes    |    660.63 |        5 |  3,303.15 |
+| 426  | Memoria USB 64GB       | Electrónica |    688.10 |        2 |  1,376.20 |
+| 427  | Jeans                  | Ropa        |  1,287.61 |        1 |  1,287.61 |
+| 428  | Teclado mecánico       | Electrónica |  6,233.48 |        2 | 12,466.96 |
+| 429  | Calculadora científica | Papelería   |    941.31 |        4 |  3,765.24 |
+| 430  | Lámpara de escritorio  | Hogar       |  1,235.46 |        5 |  6,177.30 |
+| 431  | Esterilla de yoga      | Deportes    |    927.86 |        5 |  4,639.30 |
+| 432  | Leche 1 L              | Alimentos   |    114.60 |        7 |    802.20 |
+| 433  | Aceite 1 L             | Alimentos   |    414.22 |        2 |    828.44 |
+| 434  | Aceite 1 L             | Alimentos   |    403.35 |        2 |    806.70 |
+| 435  | Memoria USB 64GB       | Electrónica |    512.25 |        2 |  1,024.50 |
+| 436  | Cafetera               | Hogar       |  3,104.44 |        1 |  3,104.44 |
+| 437  | Zapatillas deportivas  | Ropa        |  4,032.48 |        3 | 12,097.44 |
+| 438  | Café 1 lb              | Alimentos   |    456.93 |        2 |    913.86 |
+| 439  | Memoria USB 64GB       | Electrónica |    735.02 |        2 |  1,470.04 |
+| 440  | Aceite 1 L             | Alimentos   |    340.68 |        5 |  1,703.40 |
+| 441  | Audífonos Bluetooth    | Electrónica |  3,513.55 |        2 |  7,027.10 |
+| 442  | Bolígrafos (paq.)      | Papelería   |    289.61 |        1 |    289.61 |
+| 443  | Calculadora científica | Papelería   |    690.02 |        1 |    690.02 |
+| 444  | Esterilla de yoga      | Deportes    |  1,034.58 |        8 |  8,276.64 |
+| 445  | Cargador USB-C         | Electrónica |    465.08 |        2 |    930.16 |
+| 446  | Zapatillas deportivas  | Ropa        |  4,719.70 |        1 |  4,719.70 |
+| 447  | Cafetera               | Hogar       |  3,404.49 |        2 |  6,808.98 |
+| 448  | Jeans                  | Ropa        |  3,121.04 |        1 |  3,121.04 |
+| 449  | Toallas (set)          | Hogar       |  1,117.75 |        7 |  7,824.25 |
+| 450  | Teclado mecánico       | Electrónica |  5,599.86 |        4 | 22,399.44 |
+| 451  | Cafetera               | Hogar       |  3,070.87 |        7 | 21,496.09 |
+| 452  | Café 1 lb              | Alimentos   |    286.79 |        6 |  1,720.74 |
+| 453  | Café 1 lb              | Alimentos   |    519.60 |        2 |  1,039.20 |
+| 454  | Memoria USB 64GB       | Electrónica |    783.78 |       10 |  7,837.80 |
+| 455  | Esterilla de yoga      | Deportes    |  1,451.45 |        3 |  4,354.35 |
+| 456  | Zapatillas deportivas  | Ropa        |  6,756.81 |        4 | 27,027.24 |
+| 457  | Pesas 5 lb (par)       | Deportes    |  1,773.07 |        2 |  3,546.14 |
+| 458  | Mouse inalámbrico      | Electrónica |  1,044.05 |        1 |  1,044.05 |
+| 459  | Arroz 5 lb             | Alimentos   |    230.53 |        3 |    691.59 |
+| 460  | Pasta 1 lb             | Alimentos   |     62.14 |        6 |    372.84 |
+| 461  | Teclado mecánico       | Electrónica |  4,092.64 |        4 | 16,370.56 |
+| 462  | Pasta 1 lb             | Alimentos   |     77.59 |        2 |    155.18 |
+| 463  | Cuaderno               | Papelería   |     83.81 |        2 |    167.62 |
+| 464  | Monitor 24 pulgadas    | Electrónica | 10,527.92 |        2 | 21,055.84 |
+| 465  | Cafetera               | Hogar       |  4,523.16 |        1 |  4,523.16 |
+| 466  | Toallas (set)          | Hogar       |  1,102.86 |        6 |  6,617.16 |
+| 467  | Cargador USB-C         | Electrónica |    464.76 |        1 |    464.76 |
+| 468  | Jeans                  | Ropa        |  1,892.05 |        8 | 15,136.40 |
+| 469  | Camiseta               | Ropa        |    563.01 |        3 |  1,689.03 |
+| 470  | Mochila                | Papelería   |  1,187.89 |        2 |  2,375.78 |
+| 471  | Cuaderno               | Papelería   |    155.49 |        1 |    155.49 |
+| 472  | Bolígrafos (paq.)      | Papelería   |    117.66 |        3 |    352.98 |
+| 473  | Mochila                | Papelería   |  2,837.82 |        3 |  8,513.46 |
+| 474  | Audífonos Bluetooth    | Electrónica |  1,636.39 |        3 |  4,909.17 |
+| 475  | Mochila                | Papelería   |  2,397.60 |        4 |  9,590.40 |
+| 476  | Pasta 1 lb             | Alimentos   |     90.14 |        2 |    180.28 |
+| 477  | Esterilla de yoga      | Deportes    |  1,370.29 |        2 |  2,740.58 |
+| 478  | Toallas (set)          | Hogar       |    897.43 |        1 |    897.43 |
+| 479  | Mouse inalámbrico      | Electrónica |    779.70 |        2 |  1,559.40 |
+| 480  | Lámpara de escritorio  | Hogar       |  1,609.99 |        2 |  3,219.98 |
+| 481  | Esterilla de yoga      | Deportes    |  1,481.04 |        6 |  8,886.24 |
+| 482  | Café 1 lb              | Alimentos   |    478.20 |        2 |    956.40 |
+| 483  | Teclado mecánico       | Electrónica |  3,466.95 |        1 |  3,466.95 |
+| 484  | Café 1 lb              | Alimentos   |    292.26 |        1 |    292.26 |
+| 485  | Pasta 1 lb             | Alimentos   |     78.00 |        9 |    702.00 |
+| 486  | Lámpara de escritorio  | Hogar       |  2,100.63 |        4 |  8,402.52 |
+| 487  | Juego de sartenes      | Hogar       |  3,294.80 |        2 |  6,589.60 |
+| 488  | Aceite 1 L             | Alimentos   |    309.42 |        1 |    309.42 |
+| 489  | Pasta 1 lb             | Alimentos   |     80.15 |        1 |     80.15 |
+| 490  | Mochila                | Papelería   |  1,011.91 |        1 |  1,011.91 |
+| 491  | Calculadora científica | Papelería   |    978.61 |        1 |    978.61 |
+| 492  | Monitor 24 pulgadas    | Electrónica |  8,370.58 |        1 |  8,370.58 |
+| 493  | Gorra                  | Ropa        |    519.56 |        2 |  1,039.12 |
+| 494  | Resma de papel         | Papelería   |    332.56 |        3 |    997.68 |
+| 495  | Monitor 24 pulgadas    | Electrónica | 10,777.66 |        4 | 43,110.64 |
+| 496  | Chaqueta               | Ropa        |  4,381.40 |        1 |  4,381.40 |
+| 497  | Monitor 24 pulgadas    | Electrónica |  9,925.79 |       10 | 99,257.90 |
+| 498  | Mochila                | Papelería   |  2,636.42 |        1 |  2,636.42 |
+| 499  | Calculadora científica | Papelería   |  1,225.09 |        1 |  1,225.09 |
+| 500  | Lámpara de escritorio  | Hogar       |  1,905.95 |        2 |  3,811.90 |
+| 501  | Cafetera               | Hogar       |  5,561.84 |        1 |  5,561.84 |
+| 502  | Mochila                | Papelería   |  1,273.75 |       10 | 12,737.50 |
+| 503  | Esterilla de yoga      | Deportes    |  1,312.47 |        2 |  2,624.94 |
+| 504  | Resma de papel         | Papelería   |    412.26 |        3 |  1,236.78 |
+| 505  | Arroz 5 lb             | Alimentos   |    231.57 |        4 |    926.28 |
+| 506  | Pasta 1 lb             | Alimentos   |     71.92 |        7 |    503.44 |
+| 507  | Balón de fútbol        | Deportes    |  1,595.36 |        1 |  1,595.36 |
+| 508  | Pesas 5 lb (par)       | Deportes    |  1,693.54 |        3 |  5,080.62 |
+| 509  | Cafetera               | Hogar       |  4,479.00 |        3 | 13,437.00 |
+| 510  | Café 1 lb              | Alimentos   |    496.50 |        1 |    496.50 |
+| 511  | Cuaderno               | Papelería   |     96.25 |        2 |    192.50 |
+| 512  | Café 1 lb              | Alimentos   |    373.89 |        1 |    373.89 |
+| 513  | Resma de papel         | Papelería   |    528.54 |        6 |  3,171.24 |
+| 514  | Balón de fútbol        | Deportes    |  1,758.66 |        2 |  3,517.32 |
+| 515  | Mochila                | Papelería   |  3,195.68 |        2 |  6,391.36 |
+| 516  | Aceite 1 L             | Alimentos   |    410.47 |        2 |    820.94 |
+| 517  | Mochila                | Papelería   |  2,156.43 |        4 |  8,625.72 |
+| 518  | Esterilla de yoga      | Deportes    |  1,332.09 |        1 |  1,332.09 |
+| 519  | Lámpara de escritorio  | Hogar       |  1,537.13 |        1 |  1,537.13 |
+| 520  | Zapatillas deportivas  | Ropa        |  6,024.50 |        4 | 24,098.00 |
+| 521  | Aceite 1 L             | Alimentos   |    305.56 |        3 |    916.68 |
+| 522  | Esterilla de yoga      | Deportes    |    945.35 |        3 |  2,836.05 |
+| 523  | Calculadora científica | Papelería   |  1,680.12 |        2 |  3,360.24 |
+| 524  | Jeans                  | Ropa        |  1,780.91 |        1 |  1,780.91 |
+| 525  | Balón de fútbol        | Deportes    |  1,219.55 |        2 |  2,439.10 |
+| 526  | Gorra                  | Ropa        |    428.39 |        5 |  2,141.95 |
+| 527  | Chaqueta               | Ropa        |  4,436.60 |        1 |  4,436.60 |
+| 528  | Resma de papel         | Papelería   |    344.61 |        1 |    344.61 |
+| 529  | Bolígrafos (paq.)      | Papelería   |    220.35 |        1 |    220.35 |
+| 530  | Aceite 1 L             | Alimentos   |    357.82 |        1 |    357.82 |
+| 531  | Licuadora              | Hogar       |  5,382.91 |        9 | 48,446.19 |
+| 532  | Toallas (set)          | Hogar       |  1,252.89 |        6 |  7,517.34 |
+| 533  | Leche 1 L              | Alimentos   |    109.03 |        4 |    436.12 |
+| 534  | Zapatillas deportivas  | Ropa        |  3,927.08 |        1 |  3,927.08 |
+| 535  | Memoria USB 64GB       | Electrónica |    587.07 |        3 |  1,761.21 |
+| 536  | Balón de fútbol        | Deportes    |  2,069.84 |        1 |  2,069.84 |
+| 537  | Licuadora              | Hogar       |  5,490.67 |        2 | 10,981.34 |
+| 538  | Café 1 lb              | Alimentos   |    530.98 |        9 |  4,778.82 |
+| 539  | Camiseta               | Ropa        |    357.88 |        3 |  1,073.64 |
+| 540  | Teclado mecánico       | Electrónica |  3,638.25 |       10 | 36,382.50 |
+| 541  | Resma de papel         | Papelería   |    413.36 |        8 |  3,306.88 |
+| 542  | Calculadora científica | Papelería   |    963.76 |        5 |  4,818.80 |
+| 543  | Jeans                  | Ropa        |  2,662.24 |        3 |  7,986.72 |
+| 544  | Pesas 5 lb (par)       | Deportes    |    915.49 |        2 |  1,830.98 |
+| 545  | Chaqueta               | Ropa        |  4,360.40 |        1 |  4,360.40 |
+| 546  | Calculadora científica | Papelería   |  1,601.04 |        2 |  3,202.08 |
+| 547  | Monitor 24 pulgadas    | Electrónica | 11,850.16 |        1 | 11,850.16 |
+| 548  | Toallas (set)          | Hogar       |    923.60 |        1 |    923.60 |
+| 549  | Gorra                  | Ropa        |    441.31 |        4 |  1,765.24 |
+| 550  | Zapatillas deportivas  | Ropa        |  5,412.30 |        3 | 16,236.90 |
+| 551  | Zapatillas deportivas  | Ropa        |  5,963.84 |        1 |  5,963.84 |
+| 552  | Monitor 24 pulgadas    | Electrónica |  9,494.24 |        2 | 18,988.48 |
+| 553  | Mochila                | Papelería   |  2,487.67 |        3 |  7,463.01 |
+| 554  | Zapatillas deportivas  | Ropa        |  5,573.13 |        1 |  5,573.13 |
+| 555  | Toallas (set)          | Hogar       |    753.19 |        4 |  3,012.76 |
+| 556  | Mochila                | Papelería   |  1,856.44 |        3 |  5,569.32 |
+| 557  | Pasta 1 lb             | Alimentos   |     99.11 |        5 |    495.55 |
+| 558  | Cafetera               | Hogar       |  5,479.85 |        1 |  5,479.85 |
+| 559  | Pasta 1 lb             | Alimentos   |     93.71 |        1 |     93.71 |
+| 560  | Cuaderno               | Papelería   |     71.73 |        3 |    215.19 |
+| 561  | Bolígrafos (paq.)      | Papelería   |    205.99 |        1 |    205.99 |
+| 562  | Chaqueta               | Ropa        |  3,546.44 |        4 | 14,185.76 |
+| 563  | Botella deportiva      | Deportes    |    309.11 |        2 |    618.22 |
+| 564  | Monitor 24 pulgadas    | Electrónica |  8,357.64 |        2 | 16,715.28 |
+| 565  | Cuaderno               | Papelería   |    166.17 |        4 |    664.68 |
+| 566  | Camiseta               | Ropa        |    686.56 |        5 |  3,432.80 |
+| 567  | Pesas 5 lb (par)       | Deportes    |  1,536.14 |        1 |  1,536.14 |
+| 568  | Camiseta               | Ropa        |    809.99 |        1 |    809.99 |
+| 569  | Monitor 24 pulgadas    | Electrónica |  7,706.28 |        2 | 15,412.56 |
+| 570  | Toallas (set)          | Hogar       |    974.46 |        7 |  6,821.22 |
+| 571  | Leche 1 L              | Alimentos   |     92.54 |        4 |    370.16 |
+| 572  | Pesas 5 lb (par)       | Deportes    |  1,618.89 |        2 |  3,237.78 |
+| 573  | Cafetera               | Hogar       |  3,511.54 |        1 |  3,511.54 |
+| 574  | Licuadora              | Hogar       |  4,695.39 |        9 | 42,258.51 |
+| 575  | Habichuelas 1 lb       | Alimentos   |    137.53 |        2 |    275.06 |
+| 576  | Café 1 lb              | Alimentos   |    324.25 |        2 |    648.50 |
+| 577  | Jeans                  | Ropa        |  3,074.82 |        4 | 12,299.28 |
+| 578  | Audífonos Bluetooth    | Electrónica |  3,928.43 |        2 |  7,856.86 |
+| 579  | Mouse inalámbrico      | Electrónica |    604.56 |        1 |    604.56 |
+| 580  | Monitor 24 pulgadas    | Electrónica | 11,385.60 |        4 | 45,542.40 |
+| 581  | Mouse inalámbrico      | Electrónica |  1,005.41 |        2 |  2,010.82 |
+| 582  | Cafetera               | Hogar       |  2,790.80 |        6 | 16,744.80 |
+| 583  | Mouse inalámbrico      | Electrónica |    827.92 |        1 |    827.92 |
+| 584  | Esterilla de yoga      | Deportes    |  1,292.97 |        5 |  6,464.85 |
+| 585  | Jeans                  | Ropa        |  1,803.53 |        1 |  1,803.53 |
+| 586  | Pesas 5 lb (par)       | Deportes    |  1,354.92 |        1 |  1,354.92 |
+| 587  | Resma de papel         | Papelería   |    517.52 |        7 |  3,622.64 |
+| 588  | Botella deportiva      | Deportes    |    611.30 |        1 |    611.30 |
+| 589  | Gorra                  | Ropa        |    771.48 |        2 |  1,542.96 |
+| 590  | Leche 1 L              | Alimentos   |     78.95 |        2 |    157.90 |
+| 591  | Calculadora científica | Papelería   |    927.11 |        1 |    927.11 |
+| 592  | Pesas 5 lb (par)       | Deportes    |  1,786.35 |        7 | 12,504.45 |
+| 593  | Calculadora científica | Papelería   |  1,762.95 |        3 |  5,288.85 |
+| 594  | Toallas (set)          | Hogar       |    842.86 |        1 |    842.86 |
+| 595  | Balón de fútbol        | Deportes    |  2,083.34 |        6 | 12,500.04 |
+| 596  | Cargador USB-C         | Electrónica |    893.44 |        1 |    893.44 |
+| 597  | Gorra                  | Ropa        |    704.20 |        3 |  2,112.60 |
+| 598  | Mouse inalámbrico      | Electrónica |  1,053.49 |        3 |  3,160.47 |
+| 599  | Pesas 5 lb (par)       | Deportes    |  1,427.33 |        6 |  8,563.98 |
+| 600  | Zapatillas deportivas  | Ropa        |  7,285.10 |        1 |  7,285.10 |
+| 601  | Licuadora              | Hogar       |  4,664.70 |        4 | 18,658.80 |
+| 602  | Cafetera               | Hogar       |  4,785.45 |        2 |  9,570.90 |
+| 603  | Cafetera               | Hogar       |  3,218.62 |        1 |  3,218.62 |
+| 604  | Pasta 1 lb             | Alimentos   |     90.68 |        2 |    181.36 |
+| 605  | Chaqueta               | Ropa        |  5,089.84 |        2 | 10,179.68 |
+| 606  | Botella deportiva      | Deportes    |    745.06 |        2 |  1,490.12 |
+| 607  | Lámpara de escritorio  | Hogar       |  1,169.38 |        1 |  1,169.38 |
+| 608  | Juego de sartenes      | Hogar       |  1,848.66 |        3 |  5,545.98 |
+| 609  | Resma de papel         | Papelería   |    474.40 |        1 |    474.40 |
+| 610  | Lámpara de escritorio  | Hogar       |  1,045.03 |        3 |  3,135.09 |
+| 611  | Toallas (set)          | Hogar       |  1,150.64 |        8 |  9,205.12 |
+| 612  | Zapatillas deportivas  | Ropa        |  6,316.80 |        2 | 12,633.60 |
+| 613  | Botella deportiva      | Deportes    |    549.54 |        4 |  2,198.16 |
+| 614  | Jeans                  | Ropa        |  1,479.92 |        3 |  4,439.76 |
+| 615  | Cafetera               | Hogar       |  5,960.33 |        8 | 47,682.64 |
+| 616  | Cuaderno               | Papelería   |    219.42 |        1 |    219.42 |
+| 617  | Balón de fútbol        | Deportes    |  1,846.51 |        2 |  3,693.02 |
+| 618  | Pesas 5 lb (par)       | Deportes    |    974.76 |        1 |    974.76 |
+| 619  | Cafetera               | Hogar       |  3,769.64 |        1 |  3,769.64 |
+| 620  | Botella deportiva      | Deportes    |    678.53 |        1 |    678.53 |
+| 621  | Resma de papel         | Papelería   |    391.06 |        1 |    391.06 |
+| 622  | Esterilla de yoga      | Deportes    |  1,242.89 |        1 |  1,242.89 |
+| 623  | Calculadora científica | Papelería   |  1,577.09 |        7 | 11,039.63 |
+| 624  | Audífonos Bluetooth    | Electrónica |  3,073.16 |        1 |  3,073.16 |
+| 625  | Resma de papel         | Papelería   |    348.15 |        2 |    696.30 |
+| 626  | Arroz 5 lb             | Alimentos   |    232.23 |        2 |    464.46 |
+| 627  | Bolígrafos (paq.)      | Papelería   |    297.85 |        1 |    297.85 |
+| 628  | Balón de fútbol        | Deportes    |  1,680.60 |        6 | 10,083.60 |
+| 629  | Audífonos Bluetooth    | Electrónica |  2,715.83 |        2 |  5,431.66 |
+| 630  | Arroz 5 lb             | Alimentos   |    269.14 |        4 |  1,076.56 |
+| 631  | Monitor 24 pulgadas    | Electrónica | 12,994.64 |        3 | 38,983.92 |
+| 632  | Chaqueta               | Ropa        |  5,420.65 |        9 | 48,785.85 |
+| 633  | Cuaderno               | Papelería   |    103.66 |        7 |    725.62 |
+| 634  | Botella deportiva      | Deportes    |    426.21 |        7 |  2,983.47 |
+| 635  | Esterilla de yoga      | Deportes    |  1,679.17 |        3 |  5,037.51 |
+| 636  | Mouse inalámbrico      | Electrónica |  1,146.57 |        2 |  2,293.14 |
+| 637  | Cafetera               | Hogar       |  2,491.19 |        5 | 12,455.95 |
+| 638  | Arroz 5 lb             | Alimentos   |    221.90 |        3 |    665.70 |
+| 639  | Calculadora científica | Papelería   |  1,428.59 |        3 |  4,285.77 |
+| 640  | Habichuelas 1 lb       | Alimentos   |     91.20 |       10 |    912.00 |
+| 641  | Balón de fútbol        | Deportes    |  1,451.19 |        9 | 13,060.71 |
+| 642  | Audífonos Bluetooth    | Electrónica |  2,811.26 |        5 | 14,056.30 |
+| 643  | Chaqueta               | Ropa        |  4,691.52 |        8 | 37,532.16 |
+| 644  | Aceite 1 L             | Alimentos   |    206.52 |        1 |    206.52 |
+| 645  | Leche 1 L              | Alimentos   |     83.69 |        3 |    251.07 |
+| 646  | Leche 1 L              | Alimentos   |     81.14 |        3 |    243.42 |
+| 647  | Arroz 5 lb             | Alimentos   |    288.10 |        1 |    288.10 |
+| 648  | Licuadora              | Hogar       |  2,470.73 |        1 |  2,470.73 |
+| 649  | Pesas 5 lb (par)       | Deportes    |  1,713.62 |        2 |  3,427.24 |
+| 650  | Audífonos Bluetooth    | Electrónica |  1,515.59 |        2 |  3,031.18 |
+| 651  | Zapatillas deportivas  | Ropa        |  3,011.16 |        1 |  3,011.16 |
+| 652  | Leche 1 L              | Alimentos   |    103.42 |        2 |    206.84 |
+| 653  | Audífonos Bluetooth    | Electrónica |  1,768.86 |        3 |  5,306.58 |
+| 654  | Resma de papel         | Papelería   |    491.80 |        6 |  2,950.80 |
+| 655  | Teclado mecánico       | Electrónica |  4,155.24 |        5 | 20,776.20 |
+| 656  | Pesas 5 lb (par)       | Deportes    |  1,529.16 |        1 |  1,529.16 |
+| 657  | Café 1 lb              | Alimentos   |    291.65 |        2 |    583.30 |
+| 658  | Café 1 lb              | Alimentos   |    268.98 |        2 |    537.96 |
+| 659  | Aceite 1 L             | Alimentos   |    306.53 |        1 |    306.53 |
+| 660  | Jeans                  | Ropa        |  2,641.80 |        2 |  5,283.60 |
+| 661  | Bolígrafos (paq.)      | Papelería   |    180.73 |        1 |    180.73 |
+| 662  | Monitor 24 pulgadas    | Electrónica |  9,659.41 |        3 | 28,978.23 |
+| 663  | Gorra                  | Ropa        |    500.84 |        5 |  2,504.20 |
+| 664  | Pesas 5 lb (par)       | Deportes    |  1,230.48 |        3 |  3,691.44 |
+| 665  | Pesas 5 lb (par)       | Deportes    |  1,426.91 |        1 |  1,426.91 |
+| 666  | Aceite 1 L             | Alimentos   |    264.12 |        4 |  1,056.48 |
+| 667  | Pasta 1 lb             | Alimentos   |     98.01 |        2 |    196.02 |
+| 668  | Gorra                  | Ropa        |    519.01 |        8 |  4,152.08 |
+| 669  | Cafetera               | Hogar       |  5,988.79 |        1 |  5,988.79 |
+| 670  | Cuaderno               | Papelería   |    241.07 |        2 |    482.14 |
+| 671  | Pesas 5 lb (par)       | Deportes    |  1,382.30 |        1 |  1,382.30 |
+| 672  | Balón de fútbol        | Deportes    |  1,928.45 |        5 |  9,642.25 |
+| 673  | Habichuelas 1 lb       | Alimentos   |    119.94 |        3 |    359.82 |
+| 674  | Lámpara de escritorio  | Hogar       |  1,687.99 |        4 |  6,751.96 |
+| 675  | Arroz 5 lb             | Alimentos   |    242.87 |        3 |    728.61 |
+| 676  | Calculadora científica | Papelería   |  1,264.52 |        7 |  8,851.64 |
+| 677  | Botella deportiva      | Deportes    |    603.37 |        5 |  3,016.85 |
+| 678  | Chaqueta               | Ropa        |  4,078.37 |        7 | 28,548.59 |
+| 679  | Mouse inalámbrico      | Electrónica |    943.20 |        2 |  1,886.40 |
+| 680  | Balón de fútbol        | Deportes    |  1,544.83 |        3 |  4,634.49 |
+| 681  | Botella deportiva      | Deportes    |    878.43 |        2 |  1,756.86 |
+| 682  | Arroz 5 lb             | Alimentos   |    181.48 |        1 |    181.48 |
+| 683  | Resma de papel         | Papelería   |    430.66 |        4 |  1,722.64 |
+| 684  | Toallas (set)          | Hogar       |    974.12 |        2 |  1,948.24 |
+| 685  | Pesas 5 lb (par)       | Deportes    |  1,279.46 |        1 |  1,279.46 |
+| 686  | Teclado mecánico       | Electrónica |  4,163.90 |        9 | 37,475.10 |
+| 687  | Memoria USB 64GB       | Electrónica |    370.84 |        2 |    741.68 |
+| 688  | Café 1 lb              | Alimentos   |    406.33 |        2 |    812.66 |
+| 689  | Monitor 24 pulgadas    | Electrónica | 12,192.96 |        2 | 24,385.92 |
+| 690  | Teclado mecánico       | Electrónica |  2,678.73 |        4 | 10,714.92 |
+| 691  | Teclado mecánico       | Electrónica |  5,091.88 |        4 | 20,367.52 |
+| 692  | Juego de sartenes      | Hogar       |  3,347.98 |        3 | 10,043.94 |
+| 693  | Chaqueta               | Ropa        |  3,492.29 |        2 |  6,984.58 |
+| 694  | Habichuelas 1 lb       | Alimentos   |     94.76 |        3 |    284.28 |
+| 695  | Leche 1 L              | Alimentos   |     71.75 |        3 |    215.25 |
+| 696  | Toallas (set)          | Hogar       |  1,192.20 |        2 |  2,384.40 |
+| 697  | Pesas 5 lb (par)       | Deportes    |  1,126.36 |        4 |  4,505.44 |
+| 698  | Cargador USB-C         | Electrónica |    426.31 |        6 |  2,557.86 |
+| 699  | Lámpara de escritorio  | Hogar       |  1,188.98 |        2 |  2,377.96 |
+| 700  | Gorra                  | Ropa        |    616.63 |        3 |  1,849.89 |
+| 701  | Calculadora científica | Papelería   |  1,353.00 |        3 |  4,059.00 |
+| 702  | Zapatillas deportivas  | Ropa        |  6,727.59 |        3 | 20,182.77 |
+| 703  | Esterilla de yoga      | Deportes    |  1,702.42 |        3 |  5,107.26 |
+| 704  | Pesas 5 lb (par)       | Deportes    |  1,244.50 |        1 |  1,244.50 |
+| 705  | Mouse inalámbrico      | Electrónica |    729.98 |        1 |    729.98 |
+| 706  | Leche 1 L              | Alimentos   |    105.79 |        3 |    317.37 |
+| 707  | Café 1 lb              | Alimentos   |    396.00 |        3 |  1,188.00 |
+| 708  | Pesas 5 lb (par)       | Deportes    |  1,510.40 |        2 |  3,020.80 |
+| 709  | Juego de sartenes      | Hogar       |  2,743.74 |        2 |  5,487.48 |
+| 710  | Teclado mecánico       | Electrónica |  6,307.37 |        2 | 12,614.74 |
+| 711  | Toallas (set)          | Hogar       |  1,563.83 |        2 |  3,127.66 |
+| 712  | Leche 1 L              | Alimentos   |    111.08 |        2 |    222.16 |
+| 713  | Leche 1 L              | Alimentos   |     80.04 |        3 |    240.12 |
+| 714  | Lámpara de escritorio  | Hogar       |    749.04 |        1 |    749.04 |
+| 715  | Jeans                  | Ropa        |  2,761.48 |        3 |  8,284.44 |
+| 716  | Pasta 1 lb             | Alimentos   |     83.09 |        3 |    249.27 |
+| 717  | Chaqueta               | Ropa        |  4,881.49 |        2 |  9,762.98 |
+| 718  | Memoria USB 64GB       | Electrónica |    520.68 |        1 |    520.68 |
+| 719  | Arroz 5 lb             | Alimentos   |    283.04 |        3 |    849.12 |
+| 720  | Lámpara de escritorio  | Hogar       |  2,012.21 |        1 |  2,012.21 |
+| 721  | Zapatillas deportivas  | Ropa        |  6,811.00 |        1 |  6,811.00 |
+| 722  | Mouse inalámbrico      | Electrónica |    607.41 |        4 |  2,429.64 |
+| 723  | Esterilla de yoga      | Deportes    |  1,633.26 |        3 |  4,899.78 |
+| 724  | Café 1 lb              | Alimentos   |    434.85 |        5 |  2,174.25 |
+| 725  | Licuadora              | Hogar       |  4,081.25 |        3 | 12,243.75 |
+| 726  | Resma de papel         | Papelería   |    325.46 |        9 |  2,929.14 |
+| 727  | Zapatillas deportivas  | Ropa        |  5,363.68 |        8 | 42,909.44 |
+| 728  | Cuaderno               | Papelería   |     85.76 |        4 |    343.04 |
+| 729  | Arroz 5 lb             | Alimentos   |    318.95 |        6 |  1,913.70 |
+| 730  | Juego de sartenes      | Hogar       |  2,549.03 |        4 | 10,196.12 |
+| 731  | Toallas (set)          | Hogar       |  1,089.46 |        3 |  3,268.38 |
+| 732  | Gorra                  | Ropa        |    525.10 |        1 |    525.10 |
+| 733  | Monitor 24 pulgadas    | Electrónica | 10,851.49 |        1 | 10,851.49 |
+| 734  | Gorra                  | Ropa        |    870.15 |        2 |  1,740.30 |
+| 735  | Memoria USB 64GB       | Electrónica |    346.57 |        9 |  3,119.13 |
+| 736  | Esterilla de yoga      | Deportes    |  1,620.13 |        5 |  8,100.65 |
+| 737  | Café 1 lb              | Alimentos   |    540.44 |        5 |  2,702.20 |
+| 738  | Aceite 1 L             | Alimentos   |    271.03 |        1 |    271.03 |
+| 739  | Resma de papel         | Papelería   |    315.26 |        6 |  1,891.56 |
+| 740  | Camiseta               | Ropa        |    389.05 |        3 |  1,167.15 |
+| 741  | Arroz 5 lb             | Alimentos   |    197.39 |        6 |  1,184.34 |
+| 742  | Leche 1 L              | Alimentos   |     70.04 |        8 |    560.32 |
+| 743  | Juego de sartenes      | Hogar       |  4,446.44 |        2 |  8,892.88 |
+| 744  | Camiseta               | Ropa        |    906.40 |        1 |    906.40 |
+| 745  | Jeans                  | Ropa        |  1,303.57 |        3 |  3,910.71 |
+| 746  | Pesas 5 lb (par)       | Deportes    |  1,372.15 |        1 |  1,372.15 |
+| 747  | Audífonos Bluetooth    | Electrónica |  2,140.26 |        1 |  2,140.26 |
+| 748  | Bolígrafos (paq.)      | Papelería   |    194.28 |        2 |    388.56 |
+| 749  | Memoria USB 64GB       | Electrónica |    471.79 |        1 |    471.79 |
+| 750  | Habichuelas 1 lb       | Alimentos   |     90.57 |        1 |     90.57 |
+| 751  | Arroz 5 lb             | Alimentos   |    282.31 |        1 |    282.31 |
+| 752  | Zapatillas deportivas  | Ropa        |  6,904.94 |        1 |  6,904.94 |
+| 753  | Juego de sartenes      | Hogar       |  2,005.23 |        3 |  6,015.69 |
+| 754  | Bolígrafos (paq.)      | Papelería   |    176.82 |        4 |    707.28 |
+| 755  | Pesas 5 lb (par)       | Deportes    |  1,911.88 |        3 |  5,735.64 |
+| 756  | Café 1 lb              | Alimentos   |    276.01 |        1 |    276.01 |
+| 757  | Cargador USB-C         | Electrónica |    897.51 |        2 |  1,795.02 |
+| 758  | Aceite 1 L             | Alimentos   |    374.04 |        1 |    374.04 |
+| 759  | Balón de fútbol        | Deportes    |  1,072.25 |        3 |  3,216.75 |
+| 760  | Esterilla de yoga      | Deportes    |  1,534.76 |        4 |  6,139.04 |
+| 761  | Esterilla de yoga      | Deportes    |    846.53 |        3 |  2,539.59 |
+| 762  | Toallas (set)          | Hogar       |    895.54 |        1 |    895.54 |
+| 763  | Toallas (set)          | Hogar       |    985.89 |        1 |    985.89 |
+| 764  | Balón de fútbol        | Deportes    |  1,492.43 |        9 | 13,431.87 |
+| 765  | Zapatillas deportivas  | Ropa        |  3,159.91 |        6 | 18,959.46 |
+| 766  | Calculadora científica | Papelería   |  1,070.22 |        4 |  4,280.88 |
+| 767  | Arroz 5 lb             | Alimentos   |    182.34 |        1 |    182.34 |
+| 768  | Jeans                  | Ropa        |  1,279.65 |        1 |  1,279.65 |
+| 769  | Pasta 1 lb             | Alimentos   |     70.76 |        4 |    283.04 |
+| 770  | Leche 1 L              | Alimentos   |    112.11 |        1 |    112.11 |
+| 771  | Resma de papel         | Papelería   |    446.33 |        1 |    446.33 |
+| 772  | Camiseta               | Ropa        |    784.61 |        1 |    784.61 |
+| 773  | Cafetera               | Hogar       |  3,239.68 |        3 |  9,719.04 |
+| 774  | Balón de fútbol        | Deportes    |  1,165.25 |        2 |  2,330.50 |
+| 775  | Licuadora              | Hogar       |  3,006.78 |        7 | 21,047.46 |
+| 776  | Monitor 24 pulgadas    | Electrónica | 11,479.93 |        1 | 11,479.93 |
+| 777  | Pesas 5 lb (par)       | Deportes    |  1,031.39 |        4 |  4,125.56 |
+| 778  | Balón de fútbol        | Deportes    |    945.75 |        8 |  7,566.00 |
+| 779  | Resma de papel         | Papelería   |    491.41 |        4 |  1,965.64 |
+| 780  | Lámpara de escritorio  | Hogar       |    890.40 |        5 |  4,452.00 |
+| 781  | Camiseta               | Ropa        |  1,005.72 |        1 |  1,005.72 |
+| 782  | Aceite 1 L             | Alimentos   |    315.25 |        1 |    315.25 |
+| 783  | Cuaderno               | Papelería   |    154.27 |        2 |    308.54 |
+| 784  | Monitor 24 pulgadas    | Electrónica | 13,085.84 |        1 | 13,085.84 |
+| 785  | Lámpara de escritorio  | Hogar       |  1,859.99 |        7 | 13,019.93 |
+| 786  | Balón de fútbol        | Deportes    |  1,042.61 |        2 |  2,085.22 |
+| 787  | Audífonos Bluetooth    | Electrónica |  2,233.65 |        2 |  4,467.30 |
+| 788  | Café 1 lb              | Alimentos   |    303.69 |        9 |  2,733.21 |
+| 789  | Cargador USB-C         | Electrónica |    952.34 |        4 |  3,809.36 |
+| 790  | Botella deportiva      | Deportes    |    395.93 |        1 |    395.93 |
+| 791  | Esterilla de yoga      | Deportes    |    925.51 |        1 |    925.51 |
+| 792  | Camiseta               | Ropa        |    776.73 |        7 |  5,437.11 |
+| 793  | Juego de sartenes      | Hogar       |  4,213.01 |       10 | 42,130.10 |
+| 794  | Arroz 5 lb             | Alimentos   |    302.78 |        6 |  1,816.68 |
+| 795  | Zapatillas deportivas  | Ropa        |  2,931.93 |        2 |  5,863.86 |
+| 796  | Jeans                  | Ropa        |  1,783.19 |        5 |  8,915.95 |
+| 797  | Pesas 5 lb (par)       | Deportes    |  1,410.32 |        3 |  4,230.96 |
+| 798  | Café 1 lb              | Alimentos   |    469.74 |        3 |  1,409.22 |
+| 799  | Juego de sartenes      | Hogar       |  1,819.13 |        2 |  3,638.26 |
+| 800  | Cafetera               | Hogar       |  3,320.34 |        5 | 16,601.70 |
+| 801  | Teclado mecánico       | Electrónica |  2,505.85 |        3 |  7,517.55 |
+| 802  | Esterilla de yoga      | Deportes    |    724.74 |        3 |  2,174.22 |
+| 803  | Toallas (set)          | Hogar       |  1,092.03 |        1 |  1,092.03 |
+| 804  | Lámpara de escritorio  | Hogar       |    839.54 |        7 |  5,876.78 |
+| 805  | Calculadora científica | Papelería   |  1,455.97 |        2 |  2,911.94 |
+| 806  | Balón de fútbol        | Deportes    |  1,571.16 |        2 |  3,142.32 |
+| 807  | Botella deportiva      | Deportes    |    298.64 |        3 |    895.92 |
+| 808  | Habichuelas 1 lb       | Alimentos   |    157.14 |        1 |    157.14 |
+| 809  | Zapatillas deportivas  | Ropa        |  7,130.21 |        2 | 14,260.42 |
+| 810  | Esterilla de yoga      | Deportes    |    981.67 |        1 |    981.67 |
+| 811  | Mouse inalámbrico      | Electrónica |    552.08 |        5 |  2,760.40 |
+| 812  | Mouse inalámbrico      | Electrónica |    529.24 |        2 |  1,058.48 |
+| 813  | Gorra                  | Ropa        |    372.44 |        2 |    744.88 |
+| 814  | Toallas (set)          | Hogar       |    908.31 |        1 |    908.31 |
+| 815  | Audífonos Bluetooth    | Electrónica |  1,972.85 |        4 |  7,891.40 |
+| 816  | Balón de fútbol        | Deportes    |  1,022.53 |        6 |  6,135.18 |
+| 817  | Licuadora              | Hogar       |  4,546.82 |        9 | 40,921.38 |
+| 818  | Pasta 1 lb             | Alimentos   |     57.69 |        1 |     57.69 |
+| 819  | Licuadora              | Hogar       |  5,341.92 |        6 | 32,051.52 |
+| 820  | Resma de papel         | Papelería   |    347.46 |        2 |    694.92 |
+| 821  | Licuadora              | Hogar       |  2,239.46 |        5 | 11,197.30 |
+| 822  | Juego de sartenes      | Hogar       |  2,394.40 |        2 |  4,788.80 |
+| 823  | Balón de fútbol        | Deportes    |  1,573.49 |        1 |  1,573.49 |
+| 824  | Audífonos Bluetooth    | Electrónica |  4,491.48 |        1 |  4,491.48 |
+| 825  | Botella deportiva      | Deportes    |    776.04 |        1 |    776.04 |
+| 826  | Camiseta               | Ropa        |    386.29 |        2 |    772.58 |
+| 827  | Cafetera               | Hogar       |  3,675.94 |        4 | 14,703.76 |
+| 828  | Arroz 5 lb             | Alimentos   |    233.58 |        2 |    467.16 |
+| 829  | Jeans                  | Ropa        |  3,016.61 |        1 |  3,016.61 |
+| 830  | Café 1 lb              | Alimentos   |    260.39 |        3 |    781.17 |
+| 831  | Lámpara de escritorio  | Hogar       |  1,448.34 |        6 |  8,690.04 |
+| 832  | Arroz 5 lb             | Alimentos   |    192.28 |        2 |    384.56 |
+| 833  | Café 1 lb              | Alimentos   |    442.80 |        5 |  2,214.00 |
+| 834  | Cafetera               | Hogar       |  5,158.87 |       10 | 51,588.70 |
+| 835  | Esterilla de yoga      | Deportes    |  1,175.62 |        5 |  5,878.10 |
+| 836  | Chaqueta               | Ropa        |  3,758.38 |        2 |  7,516.76 |
+| 837  | Licuadora              | Hogar       |  3,252.30 |        1 |  3,252.30 |
+| 838  | Camiseta               | Ropa        |  1,037.36 |        2 |  2,074.72 |
+| 839  | Chaqueta               | Ropa        |  5,498.62 |        9 | 49,487.58 |
+| 840  | Mouse inalámbrico      | Electrónica |    942.65 |        1 |    942.65 |
+| 841  | Balón de fútbol        | Deportes    |  1,846.07 |        8 | 14,768.56 |
+| 842  | Calculadora científica | Papelería   |  1,058.03 |        5 |  5,290.15 |
+| 843  | Juego de sartenes      | Hogar       |  2,509.65 |        2 |  5,019.30 |
+| 844  | Esterilla de yoga      | Deportes    |  1,696.78 |        1 |  1,696.78 |
+| 845  | Esterilla de yoga      | Deportes    |  1,737.07 |        3 |  5,211.21 |
+| 846  | Bolígrafos (paq.)      | Papelería   |    264.07 |        5 |  1,320.35 |
+| 847  | Pasta 1 lb             | Alimentos   |     72.00 |        2 |    144.00 |
+| 848  | Audífonos Bluetooth    | Electrónica |  2,197.87 |        1 |  2,197.87 |
+| 849  | Calculadora científica | Papelería   |    650.79 |        7 |  4,555.53 |
+| 850  | Juego de sartenes      | Hogar       |  2,822.28 |        1 |  2,822.28 |
+| 851  | Camiseta               | Ropa        |    368.63 |        3 |  1,105.89 |
+| 852  | Licuadora              | Hogar       |  4,993.39 |        6 | 29,960.34 |
+| 853  | Teclado mecánico       | Electrónica |  5,318.15 |        3 | 15,954.45 |
+| 854  | Cuaderno               | Papelería   |    123.95 |        2 |    247.90 |
+| 855  | Toallas (set)          | Hogar       |  1,391.84 |        9 | 12,526.56 |
+| 856  | Esterilla de yoga      | Deportes    |    809.04 |        9 |  7,281.36 |
+| 857  | Esterilla de yoga      | Deportes    |    867.88 |        3 |  2,603.64 |
+| 858  | Toallas (set)          | Hogar       |    906.82 |        4 |  3,627.28 |
+| 859  | Juego de sartenes      | Hogar       |  3,986.49 |        8 | 31,891.92 |
+| 860  | Calculadora científica | Papelería   |  1,628.37 |        5 |  8,141.85 |
+| 861  | Cuaderno               | Papelería   |     94.60 |        2 |    189.20 |
+| 862  | Bolígrafos (paq.)      | Papelería   |    220.72 |        1 |    220.72 |
+| 863  | Café 1 lb              | Alimentos   |    349.35 |        1 |    349.35 |
+| 864  | Zapatillas deportivas  | Ropa        |  3,339.44 |        6 | 20,036.64 |
+| 865  | Memoria USB 64GB       | Electrónica |    635.01 |        4 |  2,540.04 |
+| 866  | Gorra                  | Ropa        |    306.84 |        1 |    306.84 |
+| 867  | Balón de fútbol        | Deportes    |  1,225.72 |        5 |  6,128.60 |
+| 868  | Balón de fútbol        | Deportes    |    772.22 |        2 |  1,544.44 |
+| 869  | Café 1 lb              | Alimentos   |    515.37 |        2 |  1,030.74 |
+| 870  | Aceite 1 L             | Alimentos   |    320.13 |        1 |    320.13 |
+| 871  | Pasta 1 lb             | Alimentos   |     90.80 |        4 |    363.20 |
+| 872  | Toallas (set)          | Hogar       |    673.71 |        6 |  4,042.26 |
+| 873  | Camiseta               | Ropa        |    620.91 |        8 |  4,967.28 |
+| 874  | Teclado mecánico       | Electrónica |  3,180.42 |        2 |  6,360.84 |
+| 875  | Balón de fútbol        | Deportes    |  1,520.57 |        7 | 10,643.99 |
+| 876  | Teclado mecánico       | Electrónica |  4,876.12 |        3 | 14,628.36 |
+| 877  | Habichuelas 1 lb       | Alimentos   |     82.48 |        8 |    659.84 |
+| 878  | Cafetera               | Hogar       |  5,547.99 |        1 |  5,547.99 |
+| 879  | Teclado mecánico       | Electrónica |  3,322.20 |        1 |  3,322.20 |
+| 880  | Esterilla de yoga      | Deportes    |  1,392.72 |        1 |  1,392.72 |
+| 881  | Audífonos Bluetooth    | Electrónica |  2,678.71 |        3 |  8,036.13 |
+| 882  | Café 1 lb              | Alimentos   |    266.35 |        1 |    266.35 |
+| 883  | Teclado mecánico       | Electrónica |  5,795.59 |        3 | 17,386.77 |
+| 884  | Café 1 lb              | Alimentos   |    279.10 |        1 |    279.10 |
+| 885  | Esterilla de yoga      | Deportes    |  1,772.47 |        2 |  3,544.94 |
+| 886  | Teclado mecánico       | Electrónica |  5,639.51 |        2 | 11,279.02 |
+| 887  | Esterilla de yoga      | Deportes    |    709.36 |        3 |  2,128.08 |
+| 888  | Lámpara de escritorio  | Hogar       |  2,028.24 |        2 |  4,056.48 |
+| 889  | Arroz 5 lb             | Alimentos   |    216.86 |        2 |    433.72 |
+| 890  | Lámpara de escritorio  | Hogar       |  1,546.37 |        1 |  1,546.37 |
+| 891  | Balón de fútbol        | Deportes    |    828.56 |        2 |  1,657.12 |
+| 892  | Calculadora científica | Papelería   |  1,766.31 |        3 |  5,298.93 |
+| 893  | Cuaderno               | Papelería   |    219.75 |        5 |  1,098.75 |
+| 894  | Pasta 1 lb             | Alimentos   |     92.79 |        8 |    742.32 |
+| 895  | Bolígrafos (paq.)      | Papelería   |    184.78 |        1 |    184.78 |
+| 896  | Balón de fútbol        | Deportes    |  1,453.15 |        7 | 10,172.05 |
+| 897  | Resma de papel         | Papelería   |    319.81 |        8 |  2,558.48 |
+| 898  | Café 1 lb              | Alimentos   |    534.72 |        1 |    534.72 |
+| 899  | Juego de sartenes      | Hogar       |  2,178.56 |        2 |  4,357.12 |
+| 900  | Botella deportiva      | Deportes    |    381.25 |        5 |  1,906.25 |
+| 901  | Cafetera               | Hogar       |  2,957.33 |        7 | 20,701.31 |
+| 902  | Audífonos Bluetooth    | Electrónica |  2,664.30 |        2 |  5,328.60 |
+| 903  | Zapatillas deportivas  | Ropa        |  5,098.44 |        7 | 35,689.08 |
+| 904  | Memoria USB 64GB       | Electrónica |    611.53 |        3 |  1,834.59 |
+| 905  | Arroz 5 lb             | Alimentos   |    238.02 |        1 |    238.02 |
+| 906  | Resma de papel         | Papelería   |    484.76 |        8 |  3,878.08 |
+| 907  | Cargador USB-C         | Electrónica |    934.66 |        5 |  4,673.30 |
+| 908  | Mochila                | Papelería   |  2,919.16 |        1 |  2,919.16 |
+| 909  | Botella deportiva      | Deportes    |    621.82 |        2 |  1,243.64 |
+| 910  | Lámpara de escritorio  | Hogar       |  1,304.46 |        3 |  3,913.38 |
+| 911  | Botella deportiva      | Deportes    |    275.21 |        6 |  1,651.26 |
+| 912  | Jeans                  | Ropa        |  1,298.58 |        2 |  2,597.16 |
+| 913  | Zapatillas deportivas  | Ropa        |  2,601.16 |        5 | 13,005.80 |
+| 914  | Zapatillas deportivas  | Ropa        |  3,901.73 |        2 |  7,803.46 |
+| 915  | Balón de fútbol        | Deportes    |  2,158.74 |        1 |  2,158.74 |
+| 916  | Gorra                  | Ropa        |    764.42 |        2 |  1,528.84 |
+| 917  | Botella deportiva      | Deportes    |    643.24 |        1 |    643.24 |
+| 918  | Café 1 lb              | Alimentos   |    524.03 |        2 |  1,048.06 |
+| 919  | Pasta 1 lb             | Alimentos   |    102.70 |        5 |    513.50 |
+| 920  | Bolígrafos (paq.)      | Papelería   |     94.44 |        4 |    377.76 |
+| 921  | Café 1 lb              | Alimentos   |    484.15 |        3 |  1,452.45 |
+| 922  | Cuaderno               | Papelería   |     93.01 |        6 |    558.06 |
+| 923  | Licuadora              | Hogar       |  3,023.32 |        2 |  6,046.64 |
+| 924  | Jeans                  | Ropa        |  1,747.95 |        5 |  8,739.75 |
+| 925  | Calculadora científica | Papelería   |  1,380.72 |        1 |  1,380.72 |
+| 926  | Mouse inalámbrico      | Electrónica |    729.35 |        3 |  2,188.05 |
+| 927  | Toallas (set)          | Hogar       |  1,186.88 |        2 |  2,373.76 |
+| 928  | Lámpara de escritorio  | Hogar       |  1,823.44 |        4 |  7,293.76 |
+| 929  | Camiseta               | Ropa        |    678.58 |        1 |    678.58 |
+| 930  | Bolígrafos (paq.)      | Papelería   |    268.56 |        3 |    805.68 |
+| 931  | Pesas 5 lb (par)       | Deportes    |  1,195.99 |        2 |  2,391.98 |
+| 932  | Memoria USB 64GB       | Electrónica |    304.45 |        7 |  2,131.15 |
+| 933  | Pesas 5 lb (par)       | Deportes    |  1,561.26 |        1 |  1,561.26 |
+| 934  | Chaqueta               | Ropa        |  4,817.80 |        2 |  9,635.60 |
+| 935  | Esterilla de yoga      | Deportes    |  1,108.57 |        2 |  2,217.14 |
+| 936  | Gorra                  | Ropa        |    451.20 |        2 |    902.40 |
+| 937  | Botella deportiva      | Deportes    |    629.92 |        1 |    629.92 |
+| 938  | Esterilla de yoga      | Deportes    |  1,273.75 |        3 |  3,821.25 |
+| 939  | Zapatillas deportivas  | Ropa        |  5,922.07 |        2 | 11,844.14 |
+| 940  | Zapatillas deportivas  | Ropa        |  5,702.97 |        6 | 34,217.82 |
+| 941  | Zapatillas deportivas  | Ropa        |  3,441.80 |        2 |  6,883.60 |
+| 942  | Licuadora              | Hogar       |  4,857.92 |        5 | 24,289.60 |
+| 943  | Calculadora científica | Papelería   |  1,409.61 |        4 |  5,638.44 |
+| 944  | Balón de fútbol        | Deportes    |  1,683.10 |       10 | 16,831.00 |
+| 945  | Gorra                  | Ropa        |    542.76 |        4 |  2,171.04 |
+| 946  | Resma de papel         | Papelería   |    500.32 |        2 |  1,000.64 |
+| 947  | Pesas 5 lb (par)       | Deportes    |  1,654.95 |        3 |  4,964.85 |
+| 948  | Habichuelas 1 lb       | Alimentos   |    108.68 |        2 |    217.36 |
+| 949  | Cafetera               | Hogar       |  2,642.66 |        1 |  2,642.66 |
+| 950  | Lámpara de escritorio  | Hogar       |  1,787.78 |        3 |  5,363.34 |
+| 951  | Lámpara de escritorio  | Hogar       |  1,681.65 |        1 |  1,681.65 |
+| 952  | Lámpara de escritorio  | Hogar       |  1,330.71 |        6 |  7,984.26 |
+| 953  | Zapatillas deportivas  | Ropa        |  5,427.85 |        2 | 10,855.70 |
+| 954  | Monitor 24 pulgadas    | Electrónica |  7,848.90 |        3 | 23,546.70 |
+| 955  | Resma de papel         | Papelería   |    299.23 |        6 |  1,795.38 |
+| 956  | Cuaderno               | Papelería   |    224.82 |        2 |    449.64 |
+| 957  | Gorra                  | Ropa        |    332.44 |        6 |  1,994.64 |
+| 958  | Juego de sartenes      | Hogar       |  2,828.01 |       10 | 28,280.10 |
+| 959  | Café 1 lb              | Alimentos   |    344.92 |        4 |  1,379.68 |
+| 960  | Monitor 24 pulgadas    | Electrónica |  9,662.09 |       10 | 96,620.90 |
+| 961  | Camiseta               | Ropa        |    354.01 |        1 |    354.01 |
+| 962  | Cafetera               | Hogar       |  5,034.38 |        2 | 10,068.76 |
+| 963  | Mouse inalámbrico      | Electrónica |    910.86 |        3 |  2,732.58 |
+| 964  | Leche 1 L              | Alimentos   |    127.92 |        2 |    255.84 |
+| 965  | Cargador USB-C         | Electrónica |    499.56 |        2 |    999.12 |
+| 966  | Teclado mecánico       | Electrónica |  5,527.39 |        3 | 16,582.17 |
+| 967  | Memoria USB 64GB       | Electrónica |    302.06 |        4 |  1,208.24 |
+| 968  | Lámpara de escritorio  | Hogar       |  1,168.14 |        1 |  1,168.14 |
+| 969  | Resma de papel         | Papelería   |    362.65 |        1 |    362.65 |
+| 970  | Teclado mecánico       | Electrónica |  6,293.85 |        2 | 12,587.70 |
+| 971  | Resma de papel         | Papelería   |    421.51 |        2 |    843.02 |
+| 972  | Pesas 5 lb (par)       | Deportes    |  1,277.01 |        7 |  8,939.07 |
+| 973  | Jeans                  | Ropa        |  1,529.77 |        7 | 10,708.39 |
+| 974  | Arroz 5 lb             | Alimentos   |    211.98 |        4 |    847.92 |
+| 975  | Juego de sartenes      | Hogar       |  4,002.23 |        3 | 12,006.69 |
+| 976  | Licuadora              | Hogar       |  3,409.75 |        3 | 10,229.25 |
+| 977  | Monitor 24 pulgadas    | Electrónica | 13,197.54 |        1 | 13,197.54 |
+| 978  | Resma de papel         | Papelería   |    293.12 |       10 |  2,931.20 |
+| 979  | Balón de fútbol        | Deportes    |  1,680.35 |        1 |  1,680.35 |
+| 980  | Balón de fútbol        | Deportes    |  1,325.16 |        2 |  2,650.32 |
+| 981  | Mochila                | Papelería   |  1,991.11 |        1 |  1,991.11 |
+| 982  | Balón de fútbol        | Deportes    |  1,151.67 |        3 |  3,455.01 |
+| 983  | Esterilla de yoga      | Deportes    |  1,347.36 |        4 |  5,389.44 |
+| 984  | Arroz 5 lb             | Alimentos   |    251.62 |        3 |    754.86 |
+| 985  | Camiseta               | Ropa        |  1,017.05 |        2 |  2,034.10 |
+| 986  | Bolígrafos (paq.)      | Papelería   |    251.15 |        5 |  1,255.75 |
+| 987  | Lámpara de escritorio  | Hogar       |  1,755.16 |        1 |  1,755.16 |
+| 988  | Cargador USB-C         | Electrónica |    722.27 |        1 |    722.27 |
+| 989  | Aceite 1 L             | Alimentos   |    251.59 |        1 |    251.59 |
+| 990  | Audífonos Bluetooth    | Electrónica |  4,005.70 |        3 | 12,017.10 |
+| 991  | Licuadora              | Hogar       |  4,772.44 |        1 |  4,772.44 |
+| 992  | Balón de fútbol        | Deportes    |  2,057.17 |        3 |  6,171.51 |
+| 993  | Aceite 1 L             | Alimentos   |    258.11 |        1 |    258.11 |
+| 994  | Licuadora              | Hogar       |  5,012.42 |        2 | 10,024.84 |
+| 995  | Esterilla de yoga      | Deportes    |  1,111.19 |        1 |  1,111.19 |
+| 996  | Audífonos Bluetooth    | Electrónica |  4,056.00 |        3 | 12,168.00 |
+| 997  | Lámpara de escritorio  | Hogar       |  1,236.29 |        2 |  2,472.58 |
+| 998  | Mochila                | Papelería   |  2,920.49 |        1 |  2,920.49 |
+| 999  | Jeans                  | Ropa        |  1,427.66 |        2 |  2,855.32 |
+| 1000 | Aceite 1 L             | Alimentos   |    383.86 |        4 |  1,535.44 |
++------+------------------------+-------------+-----------+----------+-----------+
+
+RESUMEN DE VENTAS
++--------------------------------------+---------------+
+| Indicador                            |         Valor |
++--------------------------------------+---------------+
+| Cantidad total de ventas registradas |         1,000 |
+| Total de unidades vendidas           |         3,135 |
+| Monto total de las ventas            | $5,991,612.93 |
+| Precio promedio de los productos     |     $1,886.68 |
+| Precio mínimo registrado             |        $55.53 |
+| Precio máximo registrado             |    $13,758.81 |
++--------------------------------------+---------------+
